@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang xml:lang>
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>Word文档编辑保护解除工具 使用文档</title>
+  <style>
+html {
+color: #1a1a1a;
+background-color: #fdfdfd;
+}
+body {
+margin: 0 auto;
+max-width: 36em;
+padding-left: 50px;
+padding-right: 50px;
+padding-top: 50px;
+padding-bottom: 50px;
+hyphens: auto;
+overflow-wrap: break-word;
+text-rendering: optimizeLegibility;
+font-kerning: normal;
+}
+@media (max-width: 600px) {
+body {
+font-size: 0.9em;
+padding: 12px;
+}
+h1 {
+font-size: 1.8em;
+}
+}
+@media print {
+html {
+background-color: white;
+}
+body {
+background-color: transparent;
+color: black;
+font-size: 12pt;
+}
+p, h2, h3 {
+orphans: 3;
+widows: 3;
+}
+h2, h3, h4 {
+page-break-after: avoid;
+}
+}
+p {
+margin: 1em 0;
+}
+a {
+color: #1a1a1a;
+}
+a:visited {
+color: #1a1a1a;
+}
+img {
+max-width: 100%;
+}
+svg {
+height: auto;
+max-width: 100%;
+}
+h1, h2, h3, h4, h5, h6 {
+margin-top: 1.4em;
+}
+h5, h6 {
+font-size: 1em;
+font-style: italic;
+}
+h6 {
+font-weight: normal;
+}
+ol, ul {
+padding-left: 1.7em;
+margin-top: 1em;
+}
+li > ol, li > ul {
+margin-top: 0;
+}
+blockquote {
+margin: 1em 0 1em 1.7em;
+padding-left: 1em;
+border-left: 2px solid #e6e6e6;
+color: #606060;
+}
+code {
+font-family: Menlo, Monaco, Consolas, 'Lucida Console', monospace;
+font-size: 85%;
+margin: 0;
+hyphens: manual;
+}
+pre {
+margin: 1em 0;
+overflow: auto;
+}
+pre code {
+padding: 0;
+overflow: visible;
+overflow-wrap: normal;
+}
+.sourceCode {
+background-color: transparent;
+overflow: visible;
+}
+hr {
+border: none;
+border-top: 1px solid #1a1a1a;
+height: 1px;
+margin: 1em 0;
+}
+table {
+margin: 1em 0;
+border-collapse: collapse;
+width: 100%;
+overflow-x: auto;
+display: block;
+font-variant-numeric: lining-nums tabular-nums;
+}
+table caption {
+margin-bottom: 0.75em;
+}
+tbody {
+margin-top: 0.5em;
+border-top: 1px solid #1a1a1a;
+border-bottom: 1px solid #1a1a1a;
+}
+th {
+border-top: 1px solid #1a1a1a;
+padding: 0.25em 0.5em 0.25em 0.5em;
+}
+td {
+padding: 0.125em 0.5em 0.25em 0.5em;
+}
+header {
+margin-bottom: 4em;
+text-align: center;
+}
+#TOC li {
+list-style: none;
+}
+#TOC ul {
+padding-left: 1.3em;
+}
+#TOC > ul {
+padding-left: 0;
+}
+#TOC a:not(:hover) {
+text-decoration: none;
+}
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+
+ul.task-list[class]{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+font-size: inherit;
+width: 0.8em;
+margin: 0 0.8em 0.2em -1.6em;
+vertical-align: middle;
+}
+</style>
+</head>
+<body>
+<header id="title-block-header">
+<h1 class="title">Word文档编辑保护解除工具 使用文档</h1>
+</header>
+<h2 id="简介">简介</h2>
+<p>Word文档编辑保护解除工具(下文以“本工具”代称)，是一个用于解决单一特定问题的专用工具，唯一用途如下：</p>
+<ul>
+<li>解除（.docx）文件的编辑保护，在不修改原文件的条件下，在原文件所在目录下生成不带编辑保护的副本文档。</li>
+</ul>
+<h2 id="使用方法">使用方法</h2>
+<p>本工具具有良好的可交互用户界面，操作流程如下：</p>
+<ol type="1">
+<li><p>双击运行;</p></li>
+<li><p>通过 <code>浏览文件</code>
+按钮或拖动要解除编辑限制的文档（.docx）文件放在主界面的矩形框内，即选中该文档;</p></li>
+<li><p>点击 <code>解除保护</code>
+按钮，工具将在后台完成相应操作；</p></li>
+<li><p>成功或失败将弹出对话框告知；</p></li>
+<li><p>成功后，已解除保护的文档存放于原文档相同目录下，命名为
+<code>原文件名_已解除保护.docx</code> 。</p></li>
+</ol>
+<h2 id="常见失败原因及解决方案">常见失败原因及解决方案</h2>
+<h3 id="提示一错误-请选择有效的word文档.docx文件">提示一：【错误】
+请选择有效的Word文档(.docx)文件</h3>
+<p><strong>原因</strong>：没有选中任何文件。</p>
+<p><strong>解决方案</strong>：通过 <code>浏览文件</code>
+按钮或拖动要解除编辑限制的文档到窗口指定区域，以选中要操作的文件。</p>
+<hr />
+<h3 id="提示二警告-请选择word文档.docx文件">提示二：【警告】
+请选择Word文档(.docx)文件</h3>
+<p><strong>原因</strong>：已选中文件，但文件不是(.docx)格式。</p>
+<p><strong>解决方案</strong>：本工具仅针对(.docx)文件有效，请重新选择文件。如果是老旧的(.doc)格式文件，先手动进行格式转换。操作流程为：使用Microsoft
+office Word
+2010以上版本，或WPS打开(.doc)文件，点击菜单栏“文件”，点击“另存为…”，在另存为的窗口中修改保存类型为“Word文档(*.docx)”，并保存。再将另存为的(.docx)文件按本工具使用方法中的操作流程进行限制解除操作。</p>
+<hr />
+<h3 id="提示三错误-无法找到settings.xml文件">提示三：【错误】
+无法找到settings.xml文件</h3>
+<p><strong>原因</strong>：文档文件损坏，可能是错误将(.doc)格式文件重命名为(.docx)引起。</p>
+<p><strong>解决方案</strong>：手动打开该文件，确保使用Word能够正常浏览文件内容。如果可以访问，请联系开发者，并尽可能提供原始文件帮助问题定位；如果不能访问，本工具对本来就异常的文件不做任何适配。</p>
+<hr />
+<h3 id="提示四错误-处理文件时出错其他错误提示">提示四：【错误】
+处理文件时出错:[其他错误提示]</h3>
+<p><strong>原因</strong>：其他未知错误，可能是错误将其他格式文件重命名为(.docx)引起。</p>
+<p><strong>解决方案</strong>：联系开发者，并尽可能提供原始文件帮助问题定位。</p>
+<h2 id="其他">其他</h2>
+<p>本工具为<strong>单文件</strong>版本，仅包含一个大小为29.7MB的（.exe）主程序，请注意区分仿冒版本。</p>
+<p><strong>开发者信息</strong></p>
+<p>GitHub：<code>xfei33</code></p>
+<p>E-Mail：<code>yanxiaoxi8@vip.qq.com</code></p>
+<h2 id="免责说明">免责说明</h2>
+<p>本工具仅在个人文档忘记编辑权限密码时，提供一个可行且无损的解决方案。<strong>使用者在使用过程中，务必严格遵守中华人民共和国相关法律法规。因不当使用本工具造成经济损失、信用损害以及违法犯法等事故，与本工具软件开发者无关，使用者应为个人行为负责</strong>。</p>
+</body>
+</html>
